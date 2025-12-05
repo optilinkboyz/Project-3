@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=LabeledMeasurement
+comment1.params=previous\ value\ label
+comment1.target=LabeledMeasurement(Measurement,\ double,\ java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ getLabel()
+numComments=3

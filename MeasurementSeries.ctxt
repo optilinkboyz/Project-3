@@ -1,0 +1,5 @@
+#BlueJ class context
+comment0.target=MeasurementSeries
+comment1.params=m
+comment1.target=java.util.ArrayList\ getMeasurementSeries(Measurement)
+numComments=2

@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=SafeUserAccount
+comment1.params=uname\ pwd
+comment1.target=SafeUserAccount(java.lang.String,\ java.lang.String)
+comment2.params=username\ password
+comment2.target=boolean\ login(java.lang.String,\ java.lang.String)
+numComments=3

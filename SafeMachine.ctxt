@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=SafeMachine
+comment1.params=type
+comment1.target=SafeMachine(java.lang.String)
+comment2.params=
+comment2.target=void\ switchOn()
+comment3.params=
+comment3.target=void\ open()
+numComments=4

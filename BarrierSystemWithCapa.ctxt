@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=BarrierSystemWithCapa
+comment1.params=type\ capa
+comment1.target=BarrierSystemWithCapa(java.lang.String,\ int)
+comment2.params=
+comment2.target=ParkingCard\ openForEntry()
+comment3.params=aCard
+comment3.target=boolean\ openForExit(ParkingCard)
+comment4.params=
+comment4.target=int\ getNoFreeSpace()
+numComments=5

@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=CoffeeMachineFinite
+comment1.params=price\ maxNo
+comment1.target=CoffeeMachineFinite(int,\ int)
+comment1.text=\r\n\ Constructor\ for\ the\ coffeeMachineFinite\r\n
+comment2.params=
+comment2.target=Kaffee\ gibGrossen()
+comment2.text=\r\n\ Return\ large\ coffee\ if\ coffees\ are\ sstill\ available\r\n
+comment3.params=
+comment3.target=Kaffee\ gibKleinen()
+comment3.text=\r\n\ Return\ a\ small\ coffee\ if\ coffees\ are\ still\ available\r\n
+comment4.params=
+comment4.target=void\ fill()
+comment4.text=\r\n\ Refills\ the\ machine\ to\ the\ maximum\ number\ of\ coffees\r\n
+comment5.params=
+comment5.target=int\ getAvailableCoffees()
+comment5.text=\r\n\ Returns\ the\ number\ of\ available\ coffees\r\n
+comment6.params=
+comment6.target=int\ getMaxNumber()
+comment6.text=\r\n\ Returns\ the\ maximum\ number\ of\ coffees\r\n
+numComments=7

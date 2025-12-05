@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Measurement
+comment1.params=previous\ value
+comment1.target=Measurement(Measurement,\ double)
+comment2.params=
+comment2.target=Measurement\ getPrevious()
+comment3.params=
+comment3.target=Measurement\ getNext()
+comment4.params=
+comment4.target=double\ getValue()
+numComments=5

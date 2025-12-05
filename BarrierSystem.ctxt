@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=BarrierSystem
+comment1.params=type
+comment1.target=BarrierSystem(java.lang.String)
+comment2.params=
+comment2.target=ParkingCard\ openForEntry()
+comment3.params=aCard
+comment3.target=boolean\ openForExit(ParkingCard)
+comment4.params=
+comment4.target=java.lang.String\ getType()
+numComments=5

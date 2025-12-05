@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=LightBulb
+comment1.params=w
+comment1.target=LightBulb(boolean)
+comment2.params=
+comment2.target=boolean\ works()
+comment3.params=
+comment3.target=java.lang.String\ toString()
+numComments=4

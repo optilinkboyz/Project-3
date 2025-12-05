@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Computer
+comment1.params=dasOs
+comment1.target=Computer(OperatingSystem)
+comment2.params=theTest
+comment2.target=boolean\ test(Test)
+comment3.params=
+comment3.target=boolean\ boot()
+comment4.params=
+comment4.target=OperatingSystem\ getOs()
+numComments=5

@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Test
+comment1.params=testName\ shouldPass
+comment1.target=Test(java.lang.String,\ boolean)
+comment2.params=
+comment2.target=java.lang.String\ getTestName()
+comment3.params=
+comment3.target=boolean\ shouldPass()
+numComments=4

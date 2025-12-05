@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=SafeComputer
+comment1.params=dasOs\ theTests
+comment1.target=SafeComputer(OperatingSystem,\ java.util.ArrayList)
+comment2.params=
+comment2.target=boolean\ boot()
+numComments=3
